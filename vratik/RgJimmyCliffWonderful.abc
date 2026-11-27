@@ -1,0 +1,510 @@
+%abc-2.1
+%%song-title       Wonderful World Beautiful People(1969)
+%%song-duration    3:16
+%%abc-creator Maestro v2.5.0
+%%abc-version 2.1
+
+X: 1
+T: Wonderful World Beautiful People(1969) (3:16) - Lute of Ages
+%%part-name Lute of Ages
+M: 4/4
+Q: 100
+K: C maj
+
++f+ z8 |
+z [d^fa] z [dfa] z [Bdg] z [Bdg] |
+z [d^fa] z [dfa] z [Bdg] z [Bdg] |
+z [d^fa] z [dfa] z [Bdg] z [Bdg] |
+z [d^fa] z [dfa] z [Bdg] z [Bdg] |
+a [d^fa] b [d-f-a-] [dfa] [e-g-b-] [e2g2b2] |
+^f [dfa] f [e-g-b-] [egb] [d-g-b-] [d2g2b2] |
+a [d^fa] b [d-f-a-] [dfa] [e-g-b-] [e2g2b2] |
+^f [dfa] f [e-g-b-] [egb] [d-g-b-] [d2g2b2] |
+% Bar 10 (0:21)
+e [^cea] e [d-^f-a-] [dfa] [c-e-a-] [c2e2a2] |
+e [^cea] e [d-^f-a-] [dfa] [c-e-a-] [c2e2a2] |
+^f [^c-e-a-] [cea] [d-f-a-] [dfa] [cea] b2 |
+^f [^c-e-a-] [cea] [d-f-a-] [dfa] [fa] z [fa] |
+z [eg] z [ce] z [Bd] z [Bd] |
+z [Bd] z [Bd] z [^fa] z [fa] |
+z [eg] z [ce] z [^ce] z [ce] |
+z [^ceg] a [cea] ^f [dfa] z [dfa] |
+z [d^fa] f g f [^cfa] z [cfa] |
+z [^c-^f-a-] [cfa] [cfa] e [dgb] d [gb] |
+% Bar 20 (0:45)
+[d2g2b2] d [d-^f-a-] [dfa] [dfa] z [dfa] |
+z [d^fa] a [dfa] f [da] z [dfa] |
+z [d^fa] f [dga] f [^cfa] z [cfa] |
+z [^c^fa] f [cfa] e [dgb] d [gb] |
+d [d-g-b-] [dgb] [^c-e-a-] [cea] [cea] z [cea] |
+z [^ceg] a [cea] ^f [da] z [dfa] |
+z [d^fa] f [d-g-a-] [dga] [^cfa] z [cfa] |
+z [^c^fa] z [cfa] e [dgb] d [gb] |
+d [d-g-b-] [dgb] [^c-e-a-] [cea] [cea] z [cea] |
+z [da] d b d [d^fa] d [e-g-b-] |
+% Bar 30 (1:09)
+[egb] [d-g-b-] [dgb] [dgb] d [d^fa] d [e-g-b-] |
+[egb] [d-g-b-] [dgb] [dgb] d2 d [e-g-b-] |
+[egb] [dgb] d [^c-^f-a-] [cfa] [c-e-a-] [cea] [cea] |
+z [^cea] z [c-^f-a-] [cfa] [c-e-a-] [cea] [c-f-a-] |
+[^c^fa] [cea] d [da] a [dfa] b [d-f-a-] |
+[d^fa] [e-g-b-] [e2g2b2] f [dfa] f [e-g-b-] |
+[egb] [d-g-b-] [d2g2b2] a [d^fa] b [d-f-a-] |
+[d^fa] [e-g-b-] [e2g2b2] f [dfa] f [e-g-b-] |
+[egb] [d-g-b-] [d2g2b2] e [^cea] e [d-^f-a-] |
+[d^fa] [^c-e-a-] [c2e2a2] e [cea] e [d-f-a-] |
+% Bar 40 (1:33)
+[d^fa] [^c-e-a-] [c2e2a2] f [c-e-a-] [cea] [d-f-a-] |
+[d^fa] [^cea] b2 f [c-e-a-] [cea] [d-f-a-] |
+[d^fa] [fa] z [fa] z [eg] z [ce] |
+z [Bd] z [Bd] z [Bd] z [Bd] |
+z [^fa] z [fa] z [eg] z [ce] |
+z [^ce] z [ce] z [ceg] a [cea] |
+^f [dfa] z [dfa] z [dfa] f g |
+^f [^cfa] z [cfa] z [c-f-a-] [cfa] [cfa] |
+e [dgb] d [gb] [d2g2b2] d [d-^f-a-] |
+[d^fa] [dfa] z [dfa] z [dfa] a [dfa] |
+% Bar 50 (1:57)
+^f [da] z [dfa] z [dfa] f [dga] |
+^f [^cfa] z [cfa] z [cfa] f [cfa] |
+e [dgb] d [gb] d [d-g-b-] [dgb] [^c-e-a-] |
+[^cea] [cea] z [cea] z [ceg] a [cea] |
+^f [da] z [dfa] z [dfa] f [d-g-a-] |
+[dga] [^c^fa] z [cfa] z [cfa] z [cfa] |
+e [dgb] d [gb] d [d-g-b-] [dgb] [^c-e-a-] |
+[^cea] [cea] z [cea] z [da] d b |
+d [d^fa] d [e-g-b-] [egb] [d-g-b-] [dgb] [dgb] |
+d [d^fa] d [e-g-b-] [egb] [d-g-b-] [dgb] [dgb] |
+% Bar 60 (2:21)
+d2 d [e-g-b-] [egb] [dgb] d [^c-^f-a-] |
+[^c^fa] [c-e-a-] [cea] [cea] z [cea] z [c-f-a-] |
+[^c^fa] [c-e-a-] [cea] [c-f-a-] [cfa] [cea] d [da] |
+a [d^fa] b [d-f-a-] [dfa] [e-g-b-] [e2g2b2] |
+^f [dfa] f [e-g-b-] [egb] [d-g-b-] [d2g2b2] |
+a [d^fa] b [d-f-a-] [dfa] [e-g-b-] [e2g2b2] |
+^f [dfa] f [e-g-b-] [egb] [d-g-b-] [d2g2b2] |
+e [^cea] e [d-^f-a-] [dfa] [c-e-a-] [c2e2a2] |
+e [^cea] e [d-^f-a-] [dfa] [c-e-a-] [c2e2a2] |
+^f [^c-e-a-] [cea] [d-f-a-] [dfa] [cea] b2 |
+% Bar 70 (2:45)
+^f [^c-e-a-] [cea] [d-f-a-] [dfa] [fa] z [fa] |
+z [eg] z [ce] z [Bd] z [Bd] |
+z [Bd] z [Bd] z [^fa] z [fa] |
+z [eg] z [ce] z [^ce] z [ce] |
+z [^ce] z [ce] a [d^fa] b [d-f-a-] |
+[d^fa] [e-g-b-] [e2g2b2] f [dfa] f [e-g-b-] |
+[egb] [d-g-b-] [d2g2b2] a [d^fa] b [d-f-a-] |
+[d^fa] [e-g-b-] [e2g2b2] f [dfa] f [e-g-b-] |
+[egb] [d-g-b-] [d2g2b2] +mp+ a [d^fa] b [d-f-a-] |
+[d^fa] [e-g-b-] [e2g2b2] f [dfa] f [e-g-b-] |
+% Bar 80 (3:09)
+[egb] [d-g-b-] [d2g2b2] +pp+ a [d^fa] b [d-f-a-] |
+[d^fa] [e-g-b-] [e2g2b2] +ppp+ f [dfa] f [e-g-b-] |
+[egb] [d-g-b-] [d2g2b2] z4 |]
+
+
+X: 7
+T: Wonderful World Beautiful People(1969) (3:16) - Basic Bagpipe
+%%part-name Basic Bagpipe
+M: 4/4
+Q: 100
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z3 b b a b2 |
+A A B d- d e z2 |
+^f f f e- e d z2 |
+A A B d- d e z2 |
+^f f f e- e d z2 |
+% Bar 10 (0:21)
+e e e ^f- f a z2 |
+e e e ^f- f a z2 |
+e e- e ^f f a b2 |
+^f e- e d- d2 z2 |
+z8 |
+z4 z3 e- |
+e d- d2 z4 |
+z g a a ^f2 z2 |
+z ^f f g f2 z2 |
+z ^f- f f e d d B |
+% Bar 20 (0:45)
+d2 d d- d2 z2 |
+z ^f a a f d z2 |
+z ^f f g f2 z2 |
+z ^f f f e d d B |
+d d- d e- e2 z2 |
+z g a a ^f d z2 |
+z ^f f g- g f z2 |
+z ^f- f f e d d B |
+d d- d e- e e z2 |
+z d d B d d d e- |
+% Bar 30 (1:09)
+e d z2 d d d e- |
+e d z2 d2 d e- |
+e d d ^f- f e- e2 |
+z3 ^f- f e- e f- |
+^f e d d A A B d- |
+d e z2 ^f f f e- |
+e d z2 A A B d- |
+d e z2 ^f f f e- |
+e d z2 e e e ^f- |
+^f a z2 e e e f- |
+% Bar 40 (1:33)
+^f a z2 e e- e f |
+^f a b2 f e- e d- |
+d2 z2 z4 |
+z8 |
+z3 e- e d- d2 |
+z4 z g a a |
+^f2 z3 f f g |
+^f2 z3 f- f f |
+e d d B d2 d d- |
+d2 z3 ^f a a |
+% Bar 50 (1:57)
+^f d z3 f f g |
+^f2 z3 f f f |
+e d d B d d- d e- |
+e2 z3 g a a |
+^f d z3 f f g- |
+g ^f z3 f- f f |
+e d d B d d- d e- |
+e e z3 d d B |
+d d d e- e d z2 |
+d d d e- e d z2 |
+% Bar 60 (2:21)
+d2 d e- e d d ^f- |
+^f e- e2 z3 f- |
+^f e- e f- f e d d |
+A A B d- d e z2 |
+^f f f e- e d z2 |
+A A B d- d e z2 |
+^f f f e- e d z2 |
+e e e ^f- f a z2 |
+e e e ^f- f a z2 |
+e e- e ^f f a b2 |
+% Bar 70 (2:45)
+^f e- e d- d2 z2 |
+z4 z3 e- |
+e d- d2 z2 e d |
+z2 e d z3 b- |
+b a ^f d A A B d- |
+d e z2 ^f f f e- |
+e d z2 A A B d- |
+d e z2 ^f f f e- |
+e d z2 +mf+ A A B d- |
+d e z2 +mp+ ^f f f e- |
+% Bar 80 (3:09)
+e d z2 +p+ A A B d- |
+d e z2 +ppp+ ^f f f e- |
+e d z2 z4 |]
+
+
+X: 17
+T: Wonderful World Beautiful People(1969) (3:16) - Brusque Bassoon
+%%part-name Brusque Bassoon
+M: 4/4
+Q: 100
+K: C maj
+
++mf+ z8 |
+D +ff+ [Dd^fa] +mf+ D- +ff+ [Ddfa] z [G,Bdg] +mf+ G,- +ff+ [G,Bdg] |
++mf+ D +ff+ [Dd^fa] +mf+ D- +ff+ [Ddfa] z [G,Bdg] +mf+ G,- +ff+ [G,Bdg] |
++mf+ D +ff+ [Dd^fa] +mf+ D- +ff+ [Ddfa] z [G,Bdg] +mf+ G,- +ff+ [G,Bdg] |
++mf+ D +ff+ [Dd^fa] +mf+ D- +ff+ [Ddfa] z [G,Bdg] +mf+ G,- +ff+ [G,Bdg] |
+[Da] [Dd^fa] [D-b] [Dd-f-a-] [dfa] [G,e-g-b-] +mf+ [G,2e2g2b2] |
++ff+ [D^f] [Ddfa] [D-f] [De-g-b-] [egb] [G,d-g-b-] +mf+ [G,2d2g2b2] |
++ff+ [Da] [Dd^fa] [D-b] [Dd-f-a-] [dfa] [G,e-g-b-] +mf+ [G,2e2g2b2] |
++ff+ [D^f] [Ddfa] [D-f] [De-g-b-] [egb] [G,d-g-b-] +mf+ [G,2d2g2b2] |
+% Bar 10 (0:21)
++ff+ [A,e] [A,^cea] [A,-e] [A,d-^f-a-] [dfa] [A,c-e-a-] +mf+ [A,2c2e2a2] |
++ff+ [A,e] [A,^cea] [A,-e] [A,d-^f-a-] [dfa] [A,c-e-a-] +mf+ [A,2c2e2a2] |
++ff+ [A,^f] [A,^c-e-a-] +mf+ [A,-cea] +ff+ [A,d-f-a-] [dfa] [A,cea] [A,2b2] |
+[A,^f] [A,^c-e-a-] +mf+ [A,-cea] +ff+ [A,d-f-a-] +mf+ [Ddfa] +ff+ [Dfa] +mf+ D- +ff+ [Dfa] |
+z [Ceg] +mf+ C- +ff+ [Cce] +mf+ G, +ff+ [G,Bd] +mf+ G,- +ff+ [G,Bd] |
+z [G,Bd] +mf+ G,- +ff+ [G,Bd] +mf+ D +ff+ [D^fa] +mf+ D- +ff+ [Dfa] |
+z [Ceg] +mf+ C- +ff+ [Cce] +mf+ A, +ff+ [A,^ce] +mf+ A,- +ff+ [A,ce] |
+z [A,^ceg] [A,-a] [A,cea] [D^f] [Ddfa] +mf+ D- +ff+ [Ddfa] |
+z [Dd^fa] [D-f] [Dg] [^F,f] [F,^cfa] +mf+ F,- +ff+ [F,cfa] |
+z [^F,^c-^f-a-] +mf+ [F,-cfa] +ff+ [F,cfa] [G,e] [G,dgb] [G,-d] [G,gb] |
+% Bar 20 (0:45)
+[d-g-b-] +mf+ [G,dgb] +ff+ [G,-d] [G,d-^f-a-] +mf+ [Ddfa] +ff+ [Ddfa] +mf+ D- +ff+ [Ddfa] |
+z [Dd^fa] [D-a] [Ddfa] [Df] [Dda] +mf+ D- +ff+ [Ddfa] |
+z [Dd^fa] [D-f] [Ddga] [^F,f] [F,^cfa] +mf+ F,- +ff+ [F,cfa] |
+z [^F,^c^fa] [F,-f] [F,cfa] [G,e] [G,dgb] [G,-d] [G,gb] |
+d [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,^c-e-a-] +mf+ [A,cea] +ff+ [A,cea] +mf+ A,- +ff+ [A,cea] |
+z [A,^ceg] [A,-a] [A,cea] [D^f] [Dda] +mf+ D- +ff+ [Ddfa] |
+z [Dd^fa] [D-f] [Dd-g-a-] +mf+ [^F,dga] +ff+ [F,^cfa] +mf+ F,- +ff+ [F,cfa] |
+z [^F,^c^fa] +mf+ F,- +ff+ [F,cfa] [G,e] [G,dgb] [G,-d] [G,gb] |
+d [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,^c-e-a-] +mf+ [A,cea] +ff+ [A,cea] +mf+ A,- +ff+ [A,cea] |
+z [A,da] [A,-d] [A,b] [Dd] [Dd^fa] [D-d] [De-g-b-] |
+% Bar 30 (1:09)
+[egb] [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,dgb] [Dd] [Dd^fa] [D-d] [De-g-b-] |
+[egb] [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,dgb] [Dd-] +mf+ [Dd] +ff+ [D-d] [De-g-b-] |
+[egb] [G,dgb] [G,-d] [G,^c-^f-a-] +mf+ [A,cfa] +ff+ [A,c-e-a-] +mf+ [A,-cea] +ff+ [A,cea] |
+z [A,^cea] +mf+ A,- +ff+ [A,c-^f-a-] +mf+ [A,cfa] +ff+ [A,c-e-a-] +mf+ [A,-cea] +ff+ [A,c-f-a-] |
+[^c^fa] [A,cea] [A,-d] [A,da] [Da] [Ddfa] [D-b] [Dd-f-a-] |
+[d^fa] [G,e-g-b-] +mf+ [G,2e2g2b2] +ff+ [Df] [Ddfa] [D-f] [De-g-b-] |
+[egb] [G,d-g-b-] +mf+ [G,2d2g2b2] +ff+ [Da] [Dd^fa] [D-b] [Dd-f-a-] |
+[d^fa] [G,e-g-b-] +mf+ [G,2e2g2b2] +ff+ [Df] [Ddfa] [D-f] [De-g-b-] |
+[egb] [G,d-g-b-] +mf+ [G,2d2g2b2] +ff+ [A,e] [A,^cea] [A,-e] [A,d-^f-a-] |
+[d^fa] [A,^c-e-a-] +mf+ [A,2c2e2a2] +ff+ [A,e] [A,cea] [A,-e] [A,d-f-a-] |
+% Bar 40 (1:33)
+[d^fa] [A,^c-e-a-] +mf+ [A,2c2e2a2] +ff+ [A,f] [A,c-e-a-] +mf+ [A,-cea] +ff+ [A,d-f-a-] |
+[d^fa] [A,^cea] [A,2b2] [A,f] [A,c-e-a-] +mf+ [A,-cea] +ff+ [A,d-f-a-] |
++mf+ [Dd^fa] +ff+ [Dfa] +mf+ D- +ff+ [Dfa] z [Ceg] +mf+ C- +ff+ [Cce] |
++mf+ G, +ff+ [G,Bd] +mf+ G,- +ff+ [G,Bd] z [G,Bd] +mf+ G,- +ff+ [G,Bd] |
++mf+ D +ff+ [D^fa] +mf+ D- +ff+ [Dfa] z [Ceg] +mf+ C- +ff+ [Cce] |
++mf+ A, +ff+ [A,^ce] +mf+ A,- +ff+ [A,ce] z [A,ceg] [A,-a] [A,cea] |
+[D^f] [Ddfa] +mf+ D- +ff+ [Ddfa] z [Ddfa] [D-f] [Dg] |
+[^F,^f] [F,^cfa] +mf+ F,- +ff+ [F,cfa] z [F,c-f-a-] +mf+ [F,-cfa] +ff+ [F,cfa] |
+[G,e] [G,dgb] [G,-d] [G,gb] [d-g-b-] +mf+ [G,dgb] +ff+ [G,-d] [G,d-^f-a-] |
++mf+ [Dd^fa] +ff+ [Ddfa] +mf+ D- +ff+ [Ddfa] z [Ddfa] [D-a] [Ddfa] |
+% Bar 50 (1:57)
+[D^f] [Dda] +mf+ D- +ff+ [Ddfa] z [Ddfa] [D-f] [Ddga] |
+[^F,^f] [F,^cfa] +mf+ F,- +ff+ [F,cfa] z [F,cfa] [F,-f] [F,cfa] |
+[G,e] [G,dgb] [G,-d] [G,gb] d [G,d-g-b-] +mf+ [G,-dgb] G, |
+A, +ff+ [A,^cea] +mf+ A,- +ff+ [A,cea] z [A,ceg] [A,-a] [A,cea] |
+[D^f] [Dda] +mf+ D- +ff+ [Ddfa] z [Ddfa] [D-f] [Dd-g-a-] |
++mf+ [^F,dga] +ff+ [F,^c^fa] +mf+ F,- +ff+ [F,cfa] z [F,cfa] +mf+ F,- +ff+ [F,cfa] |
+[G,e] [G,dgb] [G,-d] [G,gb] d [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,^c-e-a-] |
++mf+ [A,^cea] +ff+ [A,cea] +mf+ A,- +ff+ [A,cea] z [A,da] [A,-d] [A,b] |
+[Dd] [Dd^fa] [D-d] [De-g-b-] [egb] [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,dgb] |
+[Dd] [Dd^fa] [D-d] [De-g-b-] [egb] [G,d-g-b-] +mf+ [G,-dgb] +ff+ [G,dgb] |
+% Bar 60 (2:21)
+[Dd-] +mf+ [Dd] +ff+ [D-d] [De-g-b-] [egb] [G,dgb] [G,-d] [G,^c-^f-a-] |
++mf+ [A,^c^fa] +ff+ [A,c-e-a-] +mf+ [A,-cea] +ff+ [A,cea] z [A,cea] +mf+ A,- +ff+ [A,c-f-a-] |
++mf+ [A,^c^fa] +ff+ [A,c-e-a-] +mf+ [A,-cea] +ff+ [A,c-f-a-] [cfa] [A,cea] [A,-d] [A,da] |
+[Da] [Dd^fa] [D-b] [Dd-f-a-] [dfa] [G,e-g-b-] +mf+ [G,2e2g2b2] |
++ff+ [D^f] [Ddfa] [D-f] [De-g-b-] [egb] [G,d-g-b-] +mf+ [G,2d2g2b2] |
++ff+ [Da] [Dd^fa] [D-b] [Dd-f-a-] [dfa] [G,e-g-b-] +mf+ [G,2e2g2b2] |
++ff+ [D^f] [Ddfa] [D-f] [De-g-b-] [egb] [G,d-g-b-] +mf+ [G,2d2g2b2] |
++ff+ [A,e] [A,^cea] [A,-e] [A,d-^f-a-] [dfa] [A,c-e-a-] +mf+ [A,2c2e2a2] |
++ff+ [A,e] [A,^cea] [A,-e] [A,d-^f-a-] [dfa] [A,c-e-a-] +mf+ [A,2c2e2a2] |
++ff+ [A,^f] [A,^c-e-a-] +mf+ [A,-cea] +ff+ [A,d-f-a-] [dfa] [A,cea] [A,2b2] |
+% Bar 70 (2:45)
+[A,^f] [A,^c-e-a-] +mf+ [A,-cea] +ff+ [A,d-f-a-] +mf+ [Ddfa] +ff+ [Dfa] +mf+ D- +ff+ [Dfa] |
+z [Ceg] +mf+ C- +ff+ [Cce] +mf+ G, +ff+ [G,Bd] +mf+ G,- +ff+ [G,Bd] |
+z [G,Bd] +mf+ G,- +ff+ [G,Bd] +mf+ D +ff+ [D^fa] +mf+ D- +ff+ [Dfa] |
+z [Ceg] +mf+ C- +ff+ [Cce] +mf+ A, +ff+ [A,^ce] +mf+ A,- +ff+ [A,ce] |
+z [A,^ce] +mf+ A,- +ff+ [A,ce] [Da] [Dd^fa] [D-b] [Dd-f-a-] |
+[d^fa] [G,e-g-b-] +mf+ [G,2e2g2b2] +ff+ [Df] [Ddfa] [D-f] [De-g-b-] |
+[egb] [G,d-g-b-] +mf+ [G,2d2g2b2] +ff+ [Da] [Dd^fa] [D-b] [Dd-f-a-] |
+[d^fa] [G,e-g-b-] +mf+ [G,2e2g2b2] +ff+ [Df] [Ddfa] [D-f] [De-g-b-] |
+[egb] [G,d-g-b-] +mf+ [G,2d2g2b2] [Da] [Dd^fa] [D-b] [Dd-f-a-] |
+[d^fa] [G,e-g-b-] +mp+ [G,2e2g2b2] [Df] [Ddfa] [D-f] [De-g-b-] |
+% Bar 80 (3:09)
+[egb] [G,d-g-b-] +p+ [G,2d2g2b2] [Da] [Dd^fa] [D-b] [Dd-f-a-] |
+[d^fa] [G,e-g-b-] +pp+ [G,2e2g2b2] +ppp+ [Df] [Ddfa] [D-f] [De-g-b-] |
+[egb] [G,d-g-b-] [G,2d2g2b2] z4 |]
+
+
+X: 27
+T: Wonderful World Beautiful People(1969) (3:16) - Brusque Bassoon
+%%part-name Brusque Bassoon
+M: 4/4
+Q: 100
+K: C maj
+
++mf+ z8 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+% Bar 10 (0:21)
+A, A, A,2 z A, A,2 |
+A, A, A,2 z A, A,2 |
+A, A, A,2 z A, A,2 |
+A, A, A,2 D, D, D,2 |
+z C, C,2 G, G, G,2 |
+z G, G,2 D, D, D,2 |
+z C, C,2 A, A, A,2 |
+z A, A,2 D, D, D,2 |
+z D, D,2 ^F, F, F,2 |
+z ^F, F,2 G, G, G,2 |
+% Bar 20 (0:45)
+z G, G,2 D, D, D,2 |
+z D, D,2 D, D, D,2 |
+z D, D,2 ^F, F, F,2 |
+z ^F, F,2 G, G, G,2 |
+z G, G,2 A, A, A,2 |
+z A, A,2 D, D, D,2 |
+z D, D,2 ^F, F, F,2 |
+z ^F, F,2 G, G, G,2 |
+z G, G,2 A, A, A,2 |
+z A, A,2 D, D, D,2 |
+% Bar 30 (1:09)
+z G, G,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 A, A, A,2 |
+z A, A,2 A, A, A,2 |
+z A, A,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 A, A, A,2 |
+z A, A,2 A, A, A,2 |
+% Bar 40 (1:33)
+z A, A,2 A, A, A,2 |
+z A, A,2 A, A, A,2 |
+D, D, D,2 z C, C,2 |
+G, G, G,2 z G, G,2 |
+D, D, D,2 z C, C,2 |
+A, A, A,2 z A, A,2 |
+D, D, D,2 z D, D,2 |
+^F, F, F,2 z F, F,2 |
+G, G, G,2 z G, G,2 |
+D, D, D,2 z D, D,2 |
+% Bar 50 (1:57)
+D, D, D,2 z D, D,2 |
+^F, F, F,2 z F, F,2 |
+G, G, G,2 z G, G,2 |
+A, A, A,2 z A, A,2 |
+D, D, D,2 z D, D,2 |
+^F, F, F,2 z F, F,2 |
+G, G, G,2 z G, G,2 |
+A, A, A,2 z A, A,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+% Bar 60 (2:21)
+D, D, D,2 z G, G,2 |
+A, A, A,2 z A, A,2 |
+A, A, A,2 z A, A,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+D, D, D,2 z G, G,2 |
+A, A, A,2 z A, A,2 |
+A, A, A,2 z A, A,2 |
+A, A, A,2 z A, A,2 |
+% Bar 70 (2:45)
+A, A, A,2 D, D, D,2 |
+z C, C,2 G, G, G,2 |
+z G, G,2 D, D, D,2 |
+z C, C,2 A, A, A,2 |
+z A, A,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 D, D, D,2 |
+z G, G,2 +mp+ D, D, D,2 |
+z G, G,2 +p+ D, D, D,2 |
+% Bar 80 (3:09)
+z G, G,2 +pp+ D, D, D,2 |
+z G, G,2 +ppp+ D, D, D,2 |
+z G, G,2 z4 |]
+
+
+X: 8
+T: Wonderful World Beautiful People(1969) (3:16) - Basic Drum
+%%part-name Basic Drum
+M: 4/4
+Q: 100
+K: C maj
+
+ |]
+
+
+X: 9
+T: Wonderful World Beautiful People(1969) (3:16) - Lonely Mountain Fiddle
+%%part-name Lonely Mountain Fiddle
+M: 4/4
+Q: 100
+K: C maj
+
++ff+ z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 10 (0:21)
+z8 |
+z8 |
+z8 |
+z3 d- d4 |
+c3 G- G4- |
+G4 d4 |
+c3 A- A4 |
+z8 |
+z8 |
+z8 |
+% Bar 20 (0:45)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 30 (1:09)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 40 (1:33)
+z8 |
+z4 z3 d- |
+d4 c3 G- |
+G8 |
+d4 c3 A- |
+A4 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 50 (1:57)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 60 (2:21)
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 70 (2:45)
+z3 d- d4 |
+c3 G- G4- |
+G4 d4 |
+c3 A- A4- |
+A4 z4 |
+z8 |
+z8 |
+z8 |
+z8 |
+z8 |
+% Bar 80 (3:09)
+z8 |
+z8 |
+z8 |]
+
